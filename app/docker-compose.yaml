@@ -1,0 +1,19 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: StripServer
+    ports:
+      - "5000:5000"
+    environment:
+      STRIP_LED_HOST: 192.168.30.2
+      STRIP_LED_PORT: 4210
+      STRIP_LED_PIXELS: 300
+      STRIP_PLUGIN_TOKEN: 1
+      STRIP_PLUGIN_DIR: /app/instance/plugins
+    volumes:
+      - plugins:/app/instance/plugins
+
+volumes:
+  plugins:

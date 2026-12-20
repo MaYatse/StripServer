@@ -1,0 +1,110 @@
+:root {
+    font-family: system-ui, sans-serif;
+    color: #172620;
+    background: #edf2ee;
+}
+
+main {
+    width: min(42rem, calc(100% - 2rem));
+    margin: 3rem auto;
+}
+
+section {
+    margin: 1rem 0;
+    padding: 1.25rem;
+    background: white;
+    border: 1px solid #d5e0d9;
+    border-radius: .75rem;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: .8rem 0;
+    border-top: 1px solid #d5e0d9;
+}
+
+li span {
+    overflow-wrap: anywhere;
+}
+
+.plugin-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+}
+
+button.secondary, button.danger {
+    background: white;
+    border-color: currentColor;
+}
+
+button.secondary {
+    color: #20583f;
+}
+
+button.danger {
+    color: #a02b2b;
+}
+
+small, label {
+    display: block;
+    margin: .25rem 0;
+}
+
+small {
+    color: #465e53;
+}
+
+input, button {
+    font: inherit;
+}
+
+input {
+    box-sizing: border-box;
+    max-width: 100%;
+    margin-bottom: .75rem;
+}
+
+input[type="password"] {
+    width: 100%;
+    padding: .55rem;
+    border: 1px solid #81978b;
+    border-radius: .35rem;
+}
+
+form button {
+    display: block;
+}
+
+button {
+    padding: .55rem .85rem;
+    color: white;
+    background: #20583f;
+    border: 1px solid transparent;
+    border-radius: .35rem;
+    cursor: pointer;
+}
+
+button:disabled {
+    color: #465e53;
+    background: #e3ebe5;
+    cursor: default;
+}
+
+a {
+    color: #20583f;
+}
